@@ -30,8 +30,8 @@
       <p class="hero-label">Hardware Design Engineer</p>
       <h1>Hassaan Ahmed</h1>
       <p class="hero-tagline">
-        Designing domain-specific accelerators for edge AI, cryptography, and
-        hyperdimensional computing on FPGA &amp; ASIC platforms.
+        Designing RISC-V systems and hardware accelerators for machine learning,
+        cryptography, and embedded computing on FPGA &amp; ASIC platforms.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -56,27 +56,32 @@
         <div class="about-grid">
           <p>
             Electrical Engineering graduate from the <strong>National University of Sciences and Technology (NUST)</strong>
-            with strong research experience in FPGA-based domain-specific accelerators, computer architecture, and hardware security.
+            with research experience in FPGA-based computing architectures, computer architecture, embedded systems,
+            and hardware acceleration. Proficient in SystemVerilog, RISC-V microarchitecture, and hardware–software co-design.
           </p>
           <p>
-            Currently architecting encryption accelerators at <strong>InteliFPGA</strong>. Previously a
+            Currently a Hardware Design Engineer at <strong>ChipXPRT</strong>, working on Linux-capable and multi-core
+            RISC-V designs and hardware security IPs. Previously a Hardware Design Engineer at <strong>InteliFPGA</strong> and a
             <strong>Mitacs Globalink Research Intern at UQAC, Canada</strong>, where I designed a low-area
-            hyperdimensional computing accelerator with custom RISC-V ISA extensions for edge AI.
+            hyperdimensional computing accelerator with custom RISC-V ISA extensions.
           </p>
           <p>
-            My work spans deep learning hardware (GAN-based face unmasking, U-Net accelerators), post-quantum
-            cryptography (Kyber on FPGA), AES-GCM-SIV pipelined implementations, unified
+            My work also spans post-quantum cryptography (Kyber on FPGA), unified
             <strong>ASCON-128 + HDC secure edge AI processors</strong> with custom ISA extensions, and
-            comprehensive UVM-based verification environments for RISC-V cores and AXI interfaces.
+            UVM-based verification environments for RISC-V cores and AXI interfaces.
+          </p>
+          <p>
+            B.E. thesis: <strong>Machine Learning Accelerator for Real-Time Image Segmentation</strong>,
+            advised by Dr. Muhammad Imran and co-advised by Dr. Abid Rafique.
           </p>
         </div>
         <div class="interest-tags">
-          <span>Domain-Specific Accelerators</span>
-          <span>Deep Learning Hardware</span>
+          <span>FPGA-Based Computing Architectures</span>
           <span>Computer Architecture</span>
+          <span>Hardware–Software Co-Design</span>
+          <span>Embedded Systems</span>
+          <span>ML Hardware Acceleration</span>
           <span>FPGA / ASIC Design</span>
-          <span>Hardware Security</span>
-          <span>RISC-V</span>
         </div>
       </div>
     </section>
@@ -86,14 +91,26 @@
         <h2 class="section-title">Experience</h2>
         <div class="timeline">
           <article class="timeline-item">
-            <div class="timeline-date">Sep 2025 – Present</div>
+            <div class="timeline-date">Sep 2026 – Present</div>
             <div class="timeline-body">
               <h3>Hardware Design Engineer</h3>
-              <p class="org">InteliFPGA · Remote, Peshawar</p>
+              <p class="org">ChipXPRT · Islamabad</p>
               <ul>
-                <li>Architecting FPGA-friendly computation units for encryption-based accelerators</li>
-                <li>Designing modular arithmetic units and specialized transform-based datapaths</li>
-                <li>Optimizing architectures for throughput, latency, and FPGA/ASIC scalability</li>
+                <li>Designed RTL for a RISC-V core to successfully boot Linux, ensuring full-stack hardware–software compatibility</li>
+                <li>Expanded a single-core RISC-V design to a multi-core architecture with optimized interconnects</li>
+                <li>Architected dedicated hardware security IPs to establish secure execution environments</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Sep 2025 – Aug 2026</div>
+            <div class="timeline-body">
+              <h3>Hardware Design Engineer</h3>
+              <p class="org">InteliFPGA · Remote, USA</p>
+              <ul>
+                <li>Architected FPGA-friendly computation units for high-performance arithmetic acceleration</li>
+                <li>Designed modular arithmetic units and optimized transform-based datapaths for FPGA implementations</li>
+                <li>Optimized architectures for throughput, latency, and FPGA/ASIC scalability</li>
               </ul>
             </div>
           </article>
@@ -103,8 +120,8 @@
               <h3>Research Intern (Mitacs Globalink)</h3>
               <p class="org">Université du Québec à Chicoutimi (UQAC) · Saguenay, Canada</p>
               <ul>
-                <li>Designed a low-area, low-power HDC accelerator for edge AI</li>
-                <li>Proposed lightweight hypervector generation reducing on-chip memory requirements</li>
+                <li>Designed a low-area, low-power HDC accelerator for efficient embedded machine learning</li>
+                <li>Proposed lightweight hypervector generation techniques to reduce on-chip memory utilization</li>
                 <li>Integrated custom HDC instructions into a RISC-V processor via ISA extensions</li>
               </ul>
             </div>
@@ -115,7 +132,7 @@
               <h3>Junior Research Assistant</h3>
               <p class="org">System-on-Chip Design Lab, NUST · Islamabad</p>
               <ul>
-                <li>Designed a fully-integer U-Net accelerator for GAN-based face unmasking</li>
+                <li>Designed a fully-integer U-Net accelerator for real-time image segmentation</li>
                 <li>Applied model compression and INT8 quantization-aware training to eliminate external DRAM</li>
                 <li>Achieved real-time inference with deterministic latency on FPGA</li>
               </ul>
@@ -127,9 +144,9 @@
               <h3>Junior Research Assistant</h3>
               <p class="org">System-on-Chip Design Lab, NUST · Islamabad</p>
               <ul>
-                <li>Designed pipelined AES hardware supporting ECB, CTR, GCM, and GCM-SIV modes</li>
-                <li>Integrated cryptographic accelerator with a RISC-V processor</li>
-                <li>Optimized datapaths for high throughput and nonce-misuse resistance</li>
+                <li>Designed a pipelined hardware implementation of standardized AES encryption algorithms</li>
+                <li>Integrated the hardware accelerator with a RISC-V processor</li>
+                <li>Optimized arithmetic datapaths for high throughput and efficient hardware utilization</li>
               </ul>
             </div>
           </article>
@@ -141,7 +158,18 @@
               <ul>
                 <li>Designed a serial-bit RISC-V processor with a custom serial ALU</li>
                 <li>Reduced worst-case instruction latency vs. existing serial architectures</li>
-                <li>Completed RTL-to-GDS flow using Cadence tools</li>
+                <li>Optimized FSM control for cycle-efficient execution</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Jul – Aug 2023</div>
+            <div class="timeline-body">
+              <h3>Summer Intern</h3>
+              <p class="org">Signal Processing &amp; Machine Learning Lab (SIGMA) · Islamabad</p>
+              <ul>
+                <li>Developed an IoT-based smart curtain system using ESP32</li>
+                <li>Implemented mobile app control with sensor-based automation</li>
               </ul>
             </div>
           </article>
@@ -181,9 +209,7 @@
             <p>FPGA accelerators for hyperdimensional computing with Decision-Invariant Dimension Elimination (DIDE): lossless prototype reduction, BRAM-free LUT-mux class storage, and D=1024 baselines. Benchmarked on UCI HAR, PAMAP2, and ISOLET for Artix-7 and Zynq-7020.</p>
             <div class="project-tags">
               <span>VHDL</span><span>SystemVerilog</span><span>Vivado</span><span>Python</span>
-            </div>
-            <a href="https://github.com/hassan6238/HDC" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
-          </article>
+            </div>          </article>
 
           <article class="project-card">
             <div class="project-header">
@@ -214,7 +240,7 @@
               <h3>AXI-Lite Master Verification</h3>
               <span class="badge">UVM</span>
             </div>
-            <p>Complete UVM testbench with constrained-random testing, scoreboards, and protocol compliance verification under backpressure.</p>
+            <p>Complete UVM testbench with constrained-random testing, functional coverage, scoreboards, and protocol compliance verification under backpressure and corner cases.</p>
             <div class="project-tags">
               <span>SystemVerilog</span><span>UVM</span><span>AXI</span>
             </div>
@@ -274,12 +300,10 @@
               <h3>AES Hardware Accelerator</h3>
               <span class="badge">Crypto · NUST</span>
             </div>
-            <p>Pipelined AES hardware supporting multiple modes, integrated with a RISC-V processor for secure embedded applications.</p>
+            <p>Pipelined hardware implementation of standardized AES algorithms, integrated with a RISC-V processor for secure embedded applications.</p>
             <div class="project-tags">
               <span>SystemVerilog</span><span>AES</span><span>RISC-V</span>
-            </div>
-            <a href="https://github.com/Hassaan6238/AES" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
-          </article>
+            </div>          </article>
         </div>
 
         <details class="more-projects-wrap">
@@ -326,7 +350,11 @@
           </div>
           <div class="skill-group">
             <h3>Platforms</h3>
-            <p>Xilinx &amp; Intel FPGAs, Zynq-7020, Artix-7, ESP32, PetaLinux</p>
+            <p>Xilinx &amp; Intel FPGAs, Zynq-7020, Artix-7, ESP32, Arduino</p>
+          </div>
+          <div class="skill-group">
+            <h3>Embedded Systems</h3>
+            <p>Bare-Metal Programming, PetaLinux, Device Drivers</p>
           </div>
           <div class="skill-group">
             <h3>Programming</h3>
@@ -341,20 +369,28 @@
         <h2 class="section-title">Publications &amp; Manuscripts</h2>
         <ul class="pub-list">
           <li>
-            <strong>DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA</strong>
-            <span class="pub-status">Manuscript in Preparation</span>
+            <strong>SPADE:</strong> A Sampling-Optimized, PArallel, Dual-Clock Acceleration Engine for PASTA-4 Hybrid Homomorphic Encryption (HHE)
+            <span class="pub-status ready">Under Review</span>
           </li>
           <li>
             <strong>LISA:</strong> A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation
-            <span class="pub-status ready">Ready for Submission</span>
+            <span class="pub-status ready">Under Review</span>
           </li>
           <li>
-            <strong>High-Throughput Hardware Implementation of AES-GCM-SIV</strong>
-            <span class="pub-status">Manuscript in Preparation</span>
+            <strong>High-Performance Hardware Implementation of Standardized AES Algorithms</strong>
+            <span class="pub-status ready">Under Review</span>
+          </li>
+          <li>
+            <strong>DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA</strong>
+            <span class="pub-status">Work in Progress</span>
+          </li>
+          <li>
+            <strong>Post-Quantum Cryptography: Kyber on FPGA</strong>
+            <span class="pub-status">Work in Progress</span>
           </li>
           <li>
             <a href="https://ieeexplore.ieee.org/document/11599584" target="_blank" rel="noopener" class="pub-link">
-              <strong>Scalable Hyperdimensional Computing Accelerator for Edge AI</strong>
+              <strong>Scalable Hyperdimensional Computing Accelerator for Embedded Machine Learning Applications</strong>
             </a>
             <span class="pub-status published">IEEE Xplore</span>
           </li>
