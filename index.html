@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Hassaan Ahmed — Hardware Design Engineer specializing in FPGA/ASIC accelerators, RISC-V, and hardware verification." />
-  <title>Hassaan Ahmed | Hardware Design Engineer</title>
+  <meta name="description" content="Hassaan Ahmed — CPU Architect working on multi-core RISC-V processors, cache coherency, and FPGA/ASIC accelerators." />
+  <title>Hassaan Ahmed | CPU Architect</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -27,10 +27,10 @@
 
   <header class="hero">
     <div class="container hero-content">
-      <p class="hero-label">Hardware Design Engineer</p>
+      <p class="hero-label">CPU Architect</p>
       <h1>Hassaan Ahmed</h1>
       <p class="hero-tagline">
-        Designing RISC-V systems and hardware accelerators for machine learning,
+        Designing multi-core RISC-V processors and hardware accelerators for machine learning,
         cryptography, and embedded computing on FPGA &amp; ASIC platforms.
       </p>
       <div class="hero-actions">
@@ -60,13 +60,14 @@
             and hardware acceleration. Proficient in SystemVerilog, RISC-V microarchitecture, and hardware–software co-design.
           </p>
           <p>
-            Currently a Hardware Design Engineer at <strong>ChipXPRT</strong>, working on Linux-capable and multi-core
-            RISC-V designs and hardware security IPs. Previously a Hardware Design Engineer at <strong>InteliFPGA</strong> and a
+            Currently a CPU Architect at <strong>ChipXPRT</strong>, extending a Linux-booting single-core RISC-V
+            design to a multi-core processor with coherent L1/L2 caches. Previously a Hardware Design Engineer at <strong>InteliFPGA</strong> and a
             <strong>Mitacs Globalink Research Intern at UQAC, Canada</strong>, where I designed a low-area
             hyperdimensional computing accelerator with custom RISC-V ISA extensions.
           </p>
           <p>
-            My work also spans post-quantum cryptography (Kyber on FPGA), unified
+            My work also spans cryptographic engines for post-quantum (Kyber, NTRU+, MAYO) and
+            hybrid homomorphic encryption (PASTA-4), unified
             <strong>ASCON-128 + HDC secure edge AI processors</strong> with custom ISA extensions, and
             UVM-based verification environments for RISC-V cores and AXI interfaces.
           </p>
@@ -93,12 +94,12 @@
           <article class="timeline-item">
             <div class="timeline-date">Sep 2026 – Present</div>
             <div class="timeline-body">
-              <h3>Hardware Design Engineer</h3>
+              <h3>CPU Architect</h3>
               <p class="org">ChipXPRT · Islamabad</p>
               <ul>
-                <li>Designed RTL for a RISC-V core to successfully boot Linux, ensuring full-stack hardware–software compatibility</li>
-                <li>Expanded a single-core RISC-V design to a multi-core architecture with optimized interconnects</li>
-                <li>Architected dedicated hardware security IPs to establish secure execution environments</li>
+                <li>Designing a multi-core RISC-V processor, extending a Linux-booting single-core design to a multi-core architecture</li>
+                <li>Designing L1/L2 cache hierarchies in RTL and implementing multi-core cache coherency using the AMBA ACE protocol</li>
+                <li>Optimizing the RISC-V core microarchitecture for performance, timing, and area</li>
               </ul>
             </div>
           </article>
@@ -210,18 +211,6 @@
             <div class="project-tags">
               <span>VHDL</span><span>SystemVerilog</span><span>Vivado</span><span>Python</span>
             </div>          </article>
-
-          <article class="project-card">
-            <div class="project-header">
-              <h3>SNN Accelerator</h3>
-              <span class="badge">RISC-V</span>
-            </div>
-            <p>RISC-V (SERV) core interfaced with a Spiking Neural Network hardware accelerator for neuromorphic edge computing.</p>
-            <div class="project-tags">
-              <span>SystemVerilog</span><span>RISC-V</span><span>C</span>
-            </div>
-            <a href="https://github.com/Hassaan6238/SNN_accelerator" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
-          </article>
 
           <article class="project-card">
             <div class="project-header">
@@ -338,11 +327,11 @@
           </div>
           <div class="skill-group">
             <h3>Architectures</h3>
-            <p>RISC-V, Custom ISA Extensions, ASCON-128, Pipelined &amp; Multi-cycle Datapaths, HDC, SNN, DSP</p>
+            <p>RISC-V, Multi-Core &amp; Cache Coherency (AMBA ACE), L1/L2 Caches, Custom ISA Extensions, ASCON-128, Pipelined &amp; Multi-cycle Datapaths, HDC, SNN, DSP</p>
           </div>
           <div class="skill-group">
             <h3>Security &amp; Crypto</h3>
-            <p>ASCON-128 (AEAD), AES (ECB/CTR/GCM/GCM-SIV), Post-Quantum Cryptography (Kyber), NTT</p>
+            <p>ASCON-128 (AEAD), AES (ECB/CTR/GCM/GCM-SIV), Post-Quantum Cryptography (Kyber, NTRU+, MAYO), Hybrid Homomorphic Encryption (PASTA-4), NTT</p>
           </div>
           <div class="skill-group">
             <h3>EDA Tools</h3>
@@ -370,15 +359,19 @@
         <ul class="pub-list">
           <li>
             <strong>SPADE:</strong> A Sampling-Optimized, PArallel, Dual-Clock Acceleration Engine for PASTA-4 Hybrid Homomorphic Encryption (HHE)
-            <span class="pub-status ready">Under Review</span>
+            <span class="pub-status ready">Under Review · IEEE TCAS-II</span>
           </li>
           <li>
             <strong>LISA:</strong> A Fully-Integer U-Net Accelerator for Real-Time Edge Segmentation
             <span class="pub-status ready">Under Review</span>
           </li>
           <li>
+            <strong>FuseNTT:</strong> An FPGA Accelerator for NTT/INTT in NTRU+ Post-Quantum Cryptography
+            <span class="pub-status ready">Under Review · IEEE TCAS-I</span>
+          </li>
+          <li>
             <strong>High-Performance Hardware Implementation of Standardized AES Algorithms</strong>
-            <span class="pub-status ready">Under Review</span>
+            <span class="pub-status ready">Under Review · IEEE TCAD</span>
           </li>
           <li>
             <strong>DIDE: Decision-Invariant Dimension Elimination for Efficient Hyperdimensional Computing on FPGA</strong>
@@ -387,6 +380,14 @@
           <li>
             <strong>Post-Quantum Cryptography: Kyber on FPGA</strong>
             <span class="pub-status">Work in Progress</span>
+          </li>
+          <li>
+            <strong>SafeMAYO:</strong> A Unified Fault-Detecting FPGA Accelerator for MAYO Round-3 Signature
+            <span class="pub-status">In Preparation · IEEE TCAS-II</span>
+          </li>
+          <li>
+            <strong>High-Efficiency Hardware Encoding for Hyperdimensional Computing on FPGA</strong>
+            <span class="pub-status published">Accepted · IEEE Access</span>
           </li>
           <li>
             <a href="https://ieeexplore.ieee.org/document/11599584" target="_blank" rel="noopener" class="pub-link">
